@@ -1,0 +1,560 @@
+.cs-dashboard,
+.cs-shop,
+.cs-history-panel,
+.cs-panel {
+	--cs-ink: #172b4d;
+	--cs-muted: #607087;
+	--cs-border: #e1e8f0;
+	--cs-primary: #2356d8;
+	--cs-primary-dark: #193fa7;
+	--cs-soft: #f5f8fc;
+	color: var(--cs-ink);
+}
+
+.cs-dashboard,
+.cs-shop {
+	display: grid;
+	gap: 1.5rem;
+	width: 100%;
+	max-width: 72rem;
+	margin: 0 auto;
+}
+
+.cs-dashboard-header {
+	padding: clamp(1.25rem, 3vw, 2rem);
+	border-radius: 1.25rem;
+	background: linear-gradient(120deg, #102a56, #2356d8);
+	color: #fff;
+}
+
+.cs-dashboard-header .cs-eyebrow {
+	color: #c9d8ff;
+}
+
+.cs-dashboard-intro,
+.cs-dashboard-header p:last-child {
+	margin: 0;
+	color: #e4ecff;
+}
+
+.cs-eyebrow {
+	margin: 0 0 0.4rem;
+	color: var(--cs-primary);
+	font-size: 0.72rem;
+	font-weight: 750;
+	letter-spacing: 0.12em;
+	line-height: 1.4;
+	text-transform: uppercase;
+}
+
+.cs-panel {
+	box-sizing: border-box;
+	padding: clamp(1.1rem, 2.5vw, 1.6rem);
+	border: 1px solid var(--cs-border);
+	border-radius: 1rem;
+	background: #fff;
+	box-shadow: 0 0.5rem 1.75rem rgb(23 43 77 / 6%);
+}
+
+.cs-balance {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1.5rem;
+	padding: clamp(1.25rem, 3vw, 2rem);
+	border: 0;
+	background: linear-gradient(120deg, #102a56, #2356d8);
+	color: #fff;
+}
+
+.cs-balance .cs-eyebrow {
+	color: #c9d8ff;
+}
+
+.cs-balance-main {
+	display: grid;
+	gap: 0.25rem;
+}
+
+.cs-balance-amount {
+	font-size: clamp(2rem, 5vw, 3.25rem);
+	font-weight: 750;
+	letter-spacing: -0.04em;
+	line-height: 1.1;
+}
+
+.cs-reward-points {
+	display: grid;
+	gap: 0.25rem;
+	min-width: 8rem;
+	padding: 0.85rem 1rem;
+	border: 1px solid rgb(255 255 255 / 24%);
+	border-radius: 0.85rem;
+	background: rgb(255 255 255 / 10%);
+	color: #e4ecff;
+	font-size: 0.9rem;
+}
+
+.cs-reward-points strong {
+	color: #fff;
+	font-size: 1.3rem;
+}
+
+.cs-section-heading,
+.cs-shop-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	margin-bottom: 1rem;
+}
+
+.cs-section-heading h2,
+.cs-shop-header h2,
+.cs-history-panel h2,
+.cs-add-credits-panel h2 {
+	margin: 0;
+	color: var(--cs-ink);
+	font-size: clamp(1.3rem, 2.5vw, 1.65rem);
+	line-height: 1.25;
+}
+
+.cs-section-heading > p,
+.cs-shop-header > div:first-child > p:last-child {
+	max-width: 35rem;
+	margin: 0;
+	color: var(--cs-muted);
+}
+
+.cs-add-credits-panel .cs-section-heading {
+	align-items: end;
+}
+
+.cs-add-credits {
+	display: grid;
+	gap: 0.5rem;
+}
+
+.cs-add-credits > label {
+	font-weight: 650;
+}
+
+.cs-add-credits-controls {
+	display: flex;
+	align-items: center;
+	gap: 0.65rem;
+	max-width: 38rem;
+	padding: 0.35rem;
+	border: 1px solid #cbd5e1;
+	border-radius: 0.75rem;
+	background: #fff;
+}
+
+.cs-add-credits-controls > span {
+	padding-left: 0.65rem;
+	color: var(--cs-muted);
+	font-size: 1.1rem;
+	font-weight: 650;
+}
+
+.cs-add-credits-controls input[type="text"] {
+	box-sizing: border-box;
+	min-width: 0;
+	flex: 1;
+	padding: 0.7rem 0.25rem;
+	border: 0;
+	background: transparent;
+	box-shadow: none;
+}
+
+.cs-add-credits-controls input[type="text"]:focus {
+	outline: 0;
+	box-shadow: none;
+}
+
+.cs-button,
+.cs-add-credits button,
+.cs-purchase-form button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 2.75rem;
+	padding: 0.65rem 1.1rem;
+	border: 1px solid var(--cs-primary);
+	border-radius: 0.65rem;
+	background: var(--cs-primary);
+	color: #fff;
+	font: inherit;
+	font-weight: 700;
+	line-height: 1.2;
+	text-align: center;
+	text-decoration: none;
+	cursor: pointer;
+	transition: background-color 140ms ease, border-color 140ms ease, transform 140ms ease;
+}
+
+.cs-button:hover,
+.cs-add-credits button:hover,
+.cs-purchase-form button:hover {
+	border-color: var(--cs-primary-dark);
+	background: var(--cs-primary-dark);
+	color: #fff;
+}
+
+.cs-dashboard .cs-button,
+.cs-balance .cs-button,
+.cs-shop .cs-button,
+.cs-history-panel .cs-button,
+.cs-add-credits-panel .cs-button {
+	text-decoration: none !important;
+}
+
+.cs-button:focus-visible,
+.cs-add-credits button:focus-visible,
+.cs-purchase-form button:focus-visible,
+.cs-shop a:focus-visible,
+.cs-history a:focus-visible {
+	outline: 3px solid #92b4ff;
+	outline-offset: 3px;
+}
+
+.cs-add-credits button:disabled,
+.cs-purchase-form button:disabled {
+	opacity: 0.7;
+	cursor: wait;
+}
+
+.cs-form-help {
+	margin: 0;
+	color: var(--cs-muted);
+	font-size: 0.9rem;
+}
+
+.cs-add-credits-panel > p,
+.cs-history-panel > p {
+	margin-bottom: 0;
+}
+
+.cs-shop-header {
+	align-items: center;
+	margin: 0;
+	padding: 1.25rem 1.4rem;
+	border: 1px solid var(--cs-border);
+	border-radius: 1rem;
+	background: linear-gradient(120deg, #f8fbff, #edf3ff);
+}
+
+.cs-shop-header > div:first-child {
+	display: grid;
+	gap: 0.35rem;
+}
+
+.cs-shop .cs-shop-rewards {
+	color: var(--cs-primary);
+	font-size: 0.9rem;
+	font-weight: 650;
+}
+
+.cs-shop-balance {
+	display: grid;
+	gap: 0.2rem;
+	min-width: 8rem;
+	padding: 0.8rem 1rem;
+	border-radius: 0.75rem;
+	background: #fff;
+	box-shadow: 0 0.25rem 1rem rgb(23 43 77 / 7%);
+}
+
+.cs-shop-balance span {
+	color: var(--cs-muted);
+	font-size: 0.8rem;
+}
+
+.cs-shop-balance strong {
+	font-size: 1.25rem;
+}
+
+.cs-shop .cs-products {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+	gap: 1.1rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.cs-shop .cs-product-card {
+	display: flex;
+	min-width: 0;
+	flex-direction: column;
+	gap: 0.8rem;
+	padding: 0.9rem;
+	overflow-wrap: anywhere;
+	border: 1px solid var(--cs-border);
+	border-radius: 1rem;
+	background: #fff;
+	box-shadow: 0 0.35rem 1.25rem rgb(23 43 77 / 5%);
+	transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.cs-shop .cs-product-card:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 0.7rem 1.5rem rgb(23 43 77 / 10%);
+}
+
+.cs-shop .cs-product-image {
+	display: grid;
+	place-items: center;
+	aspect-ratio: 4 / 3;
+	overflow: hidden;
+	border-radius: 0.7rem;
+	background: #f2f6fc;
+}
+
+.cs-shop .cs-product-image img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+.cs-shop .cs-product-placeholder {
+	position: relative;
+	border: 1px solid #e6edf7;
+	background: radial-gradient(circle at 75% 25%, #dbe8ff 0, transparent 34%), linear-gradient(135deg, #f4f8ff, #eaf0fb);
+	color: #71819a;
+	font-size: 0.85rem;
+}
+
+.cs-shop .cs-product-placeholder::before {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 3rem;
+	height: 3rem;
+	border: 1px solid #cad8ef;
+	border-radius: 1rem;
+	background: rgb(255 255 255 / 65%);
+	content: "";
+	transform: translate(-50%, -68%) rotate(45deg);
+}
+
+.cs-shop .cs-product-placeholder span {
+	position: relative;
+	margin-top: 3.8rem;
+}
+
+.cs-shop .cs-product-title {
+	margin: 0;
+	color: var(--cs-ink);
+	font-size: 1.1rem;
+	line-height: 1.35;
+}
+
+.cs-shop .cs-product-card > p {
+	margin: 0;
+	color: var(--cs-muted);
+}
+
+.cs-shop .cs-product-card .cs-product-price {
+	color: var(--cs-ink);
+	font-size: 1.35rem;
+	font-weight: 750;
+	letter-spacing: -0.02em;
+}
+
+.cs-shop .cs-product-card .cs-product-stock {
+	display: inline-flex;
+	align-self: flex-start;
+	padding: 0.3rem 0.55rem;
+	border-radius: 99px;
+	background: #eaf7ef;
+	color: #1d7142;
+	font-size: 0.82rem;
+	font-weight: 650;
+}
+
+.cs-shop .cs-product-card .cs-product-stock.cs-stock-low {
+	background: #fff3df;
+	color: #9a5a00;
+}
+
+.cs-shop .cs-low-balance,
+.cs-shop .cs-out-of-stock {
+	color: #a33a32;
+	font-size: 0.9rem;
+	font-weight: 700;
+}
+
+.cs-shop .cs-purchase-form {
+	display: grid;
+	grid-template-columns: minmax(4.5rem, 6rem) 1fr;
+	align-items: end;
+	gap: 0.6rem;
+	margin-top: auto;
+	padding-top: 0.35rem;
+}
+
+.cs-shop .cs-purchase-form label {
+	display: grid;
+	gap: 0.35rem;
+	color: var(--cs-muted);
+	font-size: 0.85rem;
+	font-weight: 650;
+}
+
+.cs-shop .cs-purchase-form input[type="number"] {
+	box-sizing: border-box;
+	width: 100%;
+	min-height: 2.75rem;
+	padding: 0.45rem 0.55rem;
+	border: 1px solid #cbd5e1;
+	border-radius: 0.55rem;
+}
+
+.cs-shop .cs-purchase-form button {
+	width: 100%;
+	padding-right: 0.6rem;
+	padding-left: 0.6rem;
+	font-size: 0.9rem;
+}
+
+.cs-shop .cs-pagination,
+.cs-history-panel .cs-pagination {
+	display: flex;
+	justify-content: center;
+	gap: 0.75rem;
+	margin-top: 1rem;
+}
+
+.cs-shop .cs-pagination a,
+.cs-history-panel .cs-pagination a {
+	padding: 0.6rem 0.9rem;
+	border: 1px solid var(--cs-border);
+	border-radius: 0.6rem;
+	background: #fff;
+	color: var(--cs-primary);
+	font-weight: 650;
+	text-decoration: none;
+}
+
+.cs-notice {
+	margin: 0;
+	border: 1px solid var(--cs-border);
+	border-radius: 0.75rem;
+	background: #fff;
+	box-shadow: 0 0.35rem 1rem rgb(23 43 77 / 5%);
+}
+
+.cs-notice p {
+	margin: 0;
+	padding: 0.9rem 1rem;
+}
+
+.cs-notice.notice-success {
+	border-left: 4px solid #24864d;
+	background: #f0faf4;
+}
+
+.cs-notice.notice-error {
+	border-left: 4px solid #bd3b3b;
+	background: #fff5f4;
+}
+
+.cs-history-scroll {
+	overflow-x: auto;
+	border: 1px solid var(--cs-border);
+	border-radius: 0.75rem;
+}
+
+.cs-history {
+	width: 100%;
+	margin: 0;
+	border-collapse: collapse;
+	color: var(--cs-ink);
+	font-size: 0.95rem;
+}
+
+.cs-history th,
+.cs-history td {
+	padding: 0.85rem 1rem;
+	border-bottom: 1px solid var(--cs-border);
+	text-align: left;
+	white-space: nowrap;
+}
+
+.cs-history thead {
+	background: var(--cs-soft);
+}
+
+.cs-history th {
+	color: #45566f;
+	font-size: 0.82rem;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+}
+
+.cs-history tbody tr:last-child td {
+	border-bottom: 0;
+}
+
+.cs-history tbody tr:hover {
+	background: #f9fbfe;
+}
+
+.cs-history-credit {
+	color: #197244;
+	font-weight: 700;
+}
+
+.cs-history-debit {
+	color: #a33a32;
+	font-weight: 700;
+}
+
+.cs-empty-state {
+	padding: 1.5rem;
+	border: 1px dashed #cbd5e1;
+	border-radius: 0.75rem;
+	background: var(--cs-soft);
+	color: var(--cs-muted);
+	text-align: center;
+}
+
+.cs-empty-state p {
+	margin: 0;
+}
+
+@media (max-width: 640px) {
+	.cs-balance,
+	.cs-shop-header,
+	.cs-section-heading {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+
+	.cs-add-credits-controls {
+		flex-wrap: wrap;
+	}
+
+	.cs-add-credits-controls input[type="text"] {
+		flex-basis: calc(100% - 3rem);
+	}
+
+	.cs-add-credits-controls .cs-button {
+		width: 100%;
+	}
+
+	.cs-shop .cs-products {
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.cs-button,
+	.cs-add-credits button,
+	.cs-purchase-form button,
+	.cs-product-card {
+		transition: none;
+	}
+}

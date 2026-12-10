@@ -1,0 +1,672 @@
+.cs-admin-screen {
+	--cs-text: #171a32;
+	--cs-muted: #566177;
+	--cs-border: #e1e5ed;
+	--cs-accent: #4840c9;
+	--cs-accent-hover: #3830aa;
+	--cs-surface: #fff;
+	--cs-soft: #f6f7fb;
+	--cs-radius: 16px;
+	--cs-shadow: 0 2px 4px #1d284008;
+	box-sizing: border-box;
+	max-width: 1560px;
+	margin: 28px 24px 36px 20px;
+	color: var(--cs-text);
+	font-size: 14px;
+}
+
+.cs-admin-screen *,
+.cs-admin-screen *::before,
+.cs-admin-screen *::after {
+	box-sizing: border-box;
+}
+
+.cs-admin-screen [hidden] {
+	display: none !important;
+}
+
+.cs-admin-screen h1,
+.cs-admin-screen h2,
+.cs-admin-screen p {
+	margin: 0;
+}
+
+.cs-admin-heading {
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 18px;
+	margin-bottom: 22px;
+}
+
+.cs-admin-screen .cs-admin-brand {
+	display: flex;
+	align-items: center;
+	gap: 7px;
+	margin-bottom: 5px;
+	color: var(--cs-accent);
+	font-weight: 650;
+}
+
+.cs-admin-brand .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+}
+
+.cs-admin-screen h1 {
+	padding: 0;
+	color: var(--cs-text);
+	font-size: clamp(28px, 3vw, 38px);
+	font-weight: 690;
+	letter-spacing: -0.04em;
+	line-height: 1.12;
+}
+
+.cs-admin-actions,
+.cs-admin-form-footer {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.cs-admin-screen .cs-admin-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 7px;
+	min-height: 38px;
+	padding: 8px 14px;
+	border: 1px solid transparent;
+	border-radius: 8px;
+	font: inherit;
+	font-weight: 650;
+	line-height: 1.3;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.cs-admin-button .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+}
+
+.cs-admin-screen .cs-admin-primary {
+	background: var(--cs-accent);
+	color: #fff;
+}
+
+.cs-admin-screen .cs-admin-primary:hover {
+	background: var(--cs-accent-hover);
+	color: #fff;
+}
+
+.cs-admin-screen .cs-admin-secondary {
+	border-color: var(--cs-border);
+	background: var(--cs-surface);
+	color: var(--cs-text);
+}
+
+.cs-admin-screen .cs-admin-secondary:hover {
+	border-color: #b8bdd6;
+	background: var(--cs-soft);
+	color: var(--cs-text);
+}
+
+.cs-admin-metrics {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 14px;
+	margin: 0 0 18px;
+}
+
+.cs-admin-metric,
+.cs-admin-card {
+	min-width: 0;
+	border: 1px solid var(--cs-border);
+	border-radius: var(--cs-radius);
+	background: var(--cs-surface);
+	box-shadow: var(--cs-shadow);
+}
+
+.cs-admin-metric {
+	display: flex;
+	align-items: center;
+	gap: 13px;
+	padding: 16px;
+}
+
+.cs-admin-metric-icon {
+	display: grid;
+	flex: none;
+	width: 42px;
+	height: 42px;
+	place-items: center;
+	border-radius: 11px;
+	background: #eeedff;
+	color: #453fb8;
+}
+
+.cs-admin-metric-visible .cs-admin-metric-icon {
+	background: #e3f6ef;
+	color: #17664f;
+}
+
+.cs-admin-metric-stock .cs-admin-metric-icon {
+	background: #fff2dc;
+	color: #884b09;
+}
+
+.cs-admin-metric dt {
+	color: var(--cs-muted);
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.cs-admin-metric dd {
+	margin: 3px 0 0;
+	font-size: 24px;
+	font-variant-numeric: tabular-nums;
+	font-weight: 700;
+	line-height: 1;
+}
+
+.cs-admin-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(300px, 350px);
+	align-items: start;
+	gap: 18px;
+}
+
+.cs-admin-sidebar {
+	display: grid;
+	gap: 18px;
+}
+
+.cs-admin-card-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 12px;
+	min-height: 61px;
+	padding: 15px 18px;
+	border-bottom: 1px solid var(--cs-border);
+}
+
+.cs-admin-screen h2 {
+	color: var(--cs-text);
+	font-size: 17px;
+	font-weight: 680;
+	letter-spacing: -0.02em;
+	line-height: 1.3;
+}
+
+.cs-admin-card-header p {
+	margin-top: 3px;
+	color: var(--cs-muted);
+	font-size: 13px;
+	overflow-wrap: anywhere;
+}
+
+.cs-admin-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.cs-admin-search {
+	position: relative;
+}
+
+.cs-admin-search .dashicons {
+	position: absolute;
+	top: 50%;
+	left: 9px;
+	width: 16px;
+	height: 16px;
+	transform: translateY(-50%);
+	color: var(--cs-muted);
+	font-size: 16px;
+	pointer-events: none;
+}
+
+.cs-admin-screen .cs-admin-filters input,
+.cs-admin-screen .cs-admin-filters select,
+.cs-admin-screen .cs-admin-fields input:not([type="checkbox"]):not([type="file"]),
+.cs-admin-screen .cs-admin-fields textarea {
+	min-height: 37px;
+	margin: 0;
+	padding: 6px 10px;
+	border: 1px solid #cbd2df;
+	border-radius: 8px;
+	background-color: var(--cs-surface);
+	color: var(--cs-text);
+	font: inherit;
+	box-shadow: none;
+}
+
+.cs-admin-screen .cs-admin-search input {
+	width: min(202px, 100%);
+	padding-inline-start: 32px;
+}
+
+.cs-admin-screen .cs-admin-filters select {
+	padding-inline-end: 29px;
+}
+
+.cs-admin-screen :is(a, button, input, select, textarea, [tabindex]):focus-visible {
+	outline: 2px solid var(--cs-accent);
+	outline-offset: 2px;
+	box-shadow: none;
+}
+
+.cs-admin-table-scroll {
+	overflow-x: auto;
+	border-radius: 0 0 var(--cs-radius) var(--cs-radius);
+}
+
+.cs-admin-table {
+	width: 100%;
+	min-width: 500px;
+	border-collapse: collapse;
+	text-align: start;
+}
+
+.cs-admin-table th,
+.cs-admin-table td {
+	padding: 11px 12px;
+	border-bottom: 1px solid var(--cs-border);
+	text-align: start;
+}
+
+.cs-admin-table :is(th, td):first-child {
+	padding-inline-start: 18px;
+}
+
+.cs-admin-table :is(th, td):last-child {
+	padding-inline-end: 18px;
+}
+
+.cs-admin-table thead {
+	background: var(--cs-soft);
+	color: var(--cs-muted);
+	font-size: 12px;
+}
+
+.cs-admin-table thead th {
+	font-weight: 650;
+}
+
+.cs-admin-table tbody tr:last-child :is(th, td) {
+	border-bottom: 0;
+}
+
+.cs-admin-table tbody tr:hover,
+.cs-admin-table .cs-admin-selected {
+	background: #f7f7ff;
+}
+
+.cs-admin-item {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.cs-admin-item-image {
+	display: grid;
+	flex: none;
+	width: 38px;
+	height: 38px;
+	place-items: center;
+	overflow: hidden;
+	border: 1px solid #e3e5f5;
+	border-radius: 9px;
+	background: #f0f1fa;
+	color: #535d95;
+}
+
+.cs-admin-item-image img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.cs-admin-screen .cs-admin-item-name {
+	color: var(--cs-text);
+	font-weight: 650;
+	text-decoration: none;
+	overflow-wrap: anywhere;
+}
+
+.cs-admin-screen .cs-admin-item-name:hover {
+	color: var(--cs-accent);
+	text-decoration: underline;
+}
+
+.cs-admin-sku {
+	display: block;
+	margin-top: 3px;
+	color: var(--cs-muted);
+	font-family: ui-monospace, monospace;
+	font-size: 11px;
+	font-weight: 500;
+	overflow-wrap: anywhere;
+}
+
+.cs-admin-price,
+.cs-admin-stock {
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+
+.cs-admin-price {
+	font-weight: 650;
+}
+
+.cs-admin-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 4px 8px;
+	border-radius: 999px;
+	background: #eceff4;
+	color: #46536c;
+	font-size: 11px;
+	font-weight: 650;
+	line-height: 1.3;
+	white-space: nowrap;
+}
+
+.cs-admin-badge::before {
+	width: 5px;
+	height: 5px;
+	border-radius: 50%;
+	background: currentColor;
+	content: "";
+}
+
+.cs-admin-badge-visible {
+	background: #e3f6ee;
+	color: #17634d;
+}
+
+.cs-admin-badge-sold-out {
+	background: #fff0d6;
+	color: #884b09;
+}
+
+.cs-admin-table .cs-admin-edit {
+	text-align: end;
+}
+
+.cs-admin-edit a,
+.cs-admin-form-footer a:not(.cs-admin-button),
+.cs-admin-empty a {
+	color: var(--cs-accent);
+	font-weight: 650;
+	text-decoration: none;
+}
+
+.cs-admin-edit a:hover,
+.cs-admin-form-footer a:hover,
+.cs-admin-empty a:hover {
+	text-decoration: underline;
+}
+
+.cs-admin-empty {
+	padding: 26px 18px;
+	color: var(--cs-muted);
+	text-align: center;
+}
+
+.cs-admin-empty p {
+	margin-bottom: 10px;
+}
+
+.cs-admin-sidebar section {
+	scroll-margin-top: 58px;
+}
+
+.cs-admin-fields {
+	display: grid;
+	gap: 12px;
+	padding: 15px 18px;
+}
+
+.cs-admin-fields label {
+	display: grid;
+	gap: 5px;
+	min-width: 0;
+	font-size: 13px;
+	font-weight: 620;
+}
+
+.cs-admin-field-pair {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 10px;
+}
+
+.cs-admin-screen .cs-admin-fields textarea {
+	min-height: 70px;
+	resize: vertical;
+}
+
+.cs-admin-screen .cs-admin-fields :is(input:not([type="checkbox"]), textarea) {
+	width: 100%;
+}
+
+.cs-admin-fields .cs-admin-visibility {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	min-height: 24px;
+}
+
+.cs-admin-visibility input {
+	margin: 0;
+}
+
+.cs-admin-form-footer {
+	padding: 12px 18px;
+	border-top: 1px solid var(--cs-border);
+	background: var(--cs-soft);
+	border-radius: 0 0 var(--cs-radius) var(--cs-radius);
+}
+
+.cs-admin-fields .cs-admin-file {
+	padding: 10px;
+	border: 1px dashed #aeb7c9;
+	border-radius: 9px;
+	background: var(--cs-soft);
+}
+
+.cs-admin-file input {
+	padding: 2px;
+	font-size: 12px;
+}
+
+.cs-admin-file input::file-selector-button {
+	margin-inline-end: 7px;
+	padding: 5px 8px;
+	border: 1px solid var(--cs-border);
+	border-radius: 6px;
+	background: var(--cs-surface);
+	color: var(--cs-text);
+	font-family: inherit;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.cs-admin-screen .cs-admin-help {
+	color: var(--cs-muted);
+	font-size: 12px;
+}
+
+.cs-admin-screen .cs-notice {
+	margin: 0 0 18px;
+	padding: 10px 14px;
+	border-top-right-radius: 8px;
+	border-bottom-right-radius: 8px;
+}
+
+.cs-admin-filters {
+	align-items: center;
+}
+
+.cs-admin-clear {
+	color: var(--cs-accent);
+	font-weight: 650;
+}
+
+.cs-admin-pagination {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	padding: 12px 18px;
+	border-top: 1px solid var(--cs-border);
+	color: var(--cs-muted);
+	font-size: 13px;
+}
+
+.cs-admin-pagination nav {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.cs-admin-screen .cs-admin-pagination .cs-admin-button {
+	min-height: 32px;
+	padding: 5px 10px;
+}
+
+.cs-admin-adjust-table {
+	min-width: 620px;
+}
+
+.cs-admin-adjust-table .cs-admin-reason {
+	min-width: 120px;
+	max-width: 250px;
+	overflow-wrap: anywhere;
+}
+
+.cs-admin-note {
+	white-space: pre-line;
+}
+
+.cs-admin-account-id {
+	display: block;
+	margin-top: 2px;
+	color: var(--cs-muted);
+	font-size: 11px;
+	font-weight: 400;
+}
+
+.cs-admin-original {
+	margin-top: 6px;
+	color: var(--cs-muted);
+	font-size: 12px;
+	white-space: normal;
+}
+
+.cs-admin-original summary {
+	cursor: pointer;
+}
+
+.cs-admin-original strong {
+	display: block;
+	margin-top: 4px;
+}
+
+.cs-admin-date {
+	white-space: nowrap;
+}
+
+.cs-admin-credit {
+	color: #17634d;
+}
+
+.cs-admin-debit {
+	color: #944318;
+}
+
+@media (max-width: 1080px) {
+	.cs-admin-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.cs-admin-sidebar {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		align-items: start;
+	}
+}
+
+@media (max-width: 600px) {
+	.cs-admin-screen {
+		margin: 18px 12px 24px 0;
+	}
+
+	.cs-admin-sidebar {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.cs-admin-metrics {
+		gap: 7px;
+	}
+
+	.cs-admin-metric {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 7px;
+		padding: 10px;
+	}
+
+	.cs-admin-metric-icon {
+		width: 31px;
+		height: 31px;
+		font-size: 16px;
+	}
+
+	.cs-admin-metric dd {
+		font-size: 20px;
+	}
+
+	.cs-admin-product-table {
+		min-width: 0;
+	}
+
+	.cs-admin-table th,
+	.cs-admin-table td {
+		padding: 9px 6px;
+	}
+
+	.cs-admin-table :is(th, td):first-child {
+		padding-inline-start: 10px;
+	}
+
+	.cs-admin-product-table :is(th, td):last-child {
+		display: none;
+	}
+
+	.cs-admin-item {
+		gap: 6px;
+	}
+
+	.cs-admin-item-image {
+		width: 30px;
+		height: 30px;
+	}
+
+	.cs-admin-badge {
+		gap: 4px;
+		padding-inline: 6px;
+		font-size: 10px;
+	}
+}

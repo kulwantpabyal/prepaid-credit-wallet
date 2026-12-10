@@ -1,0 +1,24 @@
+Credit Shop | Stock races and duplicate charges
+
+Stock race
+
+Checkout starts an InnoDB transaction and locks the customer's wallet row
+before locking the product row with SELECT ... FOR UPDATE. The stock update
+requires stock >= requested quantity. The wallet debit requires balance >=
+purchase cost. Stock, the debit, the purchase, the ledger entry, and reward
+updates commit together. If checkout fails, those changes roll back.
+
+Double charge
+
+Each purchase form carries a UUID. Checkout inserts it into cs_requests,
+where request_token is the primary key, before making any checkout changes.
+The first request saves its result in the same transaction. A duplicate
+replays the stored outcome for the same customer and skips the charge.
+The form also disables the submit button after submission.
+
+Verification
+
+Run `php tests/concurrency-test.php` on a test copy with SHOP-001 at
+$25.00 and 10 in stock. Two buyers requesting 7 each yield one successful
+purchase and 3 units left. Two parallel submissions of the same token
+result in one $50.00 charge for the two-unit purchase.
